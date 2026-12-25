@@ -1,0 +1,20 @@
+{
+  "name": "anrt_checker",
+  "package": "anrt-checker",
+  "version": "1.0.0",
+  "title": "مكتبة anrt_checker للغة APL",
+  "description": "مكتبة anrt_checker للغة APL. كلمات عربية للغة APL تلف حزمة anrt_checker.",
+  "entry": "anrt_checker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "anrt-checker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "anrt_checker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-anrt_checker"
+}
