@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة anrt_checker للغة APL
 
 مكتبة anrt_checker للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `anrt_checker`.
